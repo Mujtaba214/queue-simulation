@@ -30,20 +30,20 @@ A Windows desktop app (C# / Windows Forms) that combines two queueing-theory too
 
 ## Build & Run
 
-**Visual Studio:** open `QueueSuite.csproj` and press **F5**.
+**Visual Studio:** open `QueueSimulator.csproj` and press **F5**.
 
 **Command line:**
 ```bash
 git clone <your-repo-url>
-cd QueueSuite
+cd QueueSimulator
 dotnet run
 ```
 
 ## Project Structure
 
 ```
-QueueSuite/
-├── QueueSuite.csproj
+QueueSimulator/
+├── QueueSimulator.csproj
 ├── Program.cs              # Entry point
 ├── MainWindow.cs           # Host window with the two tabs
 ├── Calculator/
